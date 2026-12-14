@@ -1,16 +1,26 @@
-# Intelli Path – Intelligent Education Planning System
+# Intelli Path Frontend Demo
 
-An AI-powered education and career planning platform that unifies student profiling, explainable program/career recommendations (SHAP), weighted skill-gap diagnostics, prerequisite-aware DAG learning roadmaps, cross-field Pivot Mode analysis, an NLP CV Analyzer, and a RAG-based AI Career Counsellor grounded in verified O*NET, ESCO, and HEC datasets.
+A responsive, single-page frontend prototype based on the uploaded Intelli Path FYP document.
 
-## Team Members (BSSE – F2023–S2027, UMT)
-- **Ahmad Shehryar Feroz** (`S2023065076`) – Module 1: Adaptive Test & Hybrid Recommender
-- **Muhammad Ahmad Farhan** (`F2023065201`) – Module 2: Skill-Gap, DAG Roadmap & Pivot Mode
-- **Muhammad Ali** (`F2021065017`) – Module 3: AI Career Counsellor (RAG) & CV Analyzer
-- **Muhammad Ali Asad** (`F2023065141`) – Module 4: Platform Core, Dashboards & Admin Governance
+## Run locally
+1. Extract the ZIP.
+2. Open `index.html` in Chrome, Edge or Firefox.
 
-**Project Supervisor:** Dr. Amber Sultan (Department of Software Engineering, SST, UMT)
+No build tools or installation are required. Chart.js and Google Fonts load from CDNs, so an internet connection improves the display.
 
-## Repository Structure
-- `/frontend` – React + Chart.js responsive web portal (Student, Advisor, and Admin interfaces)
-- `/backend` – FastAPI REST API, JWT authentication, RBAC, and PostgreSQL (`pgvector` + `JSONB`) models
-- `/ai_engine` – Hybrid Recommender, SHAP Explainer, DAG Roadmap Generator, Pivot Mode, NLP CV Analyzer, and RAG Pipeline
+## Deploy to Netlify
+1. Open https://app.netlify.com/drop
+2. Drag the extracted `intelli_path_frontend` folder onto the page.
+3. Netlify will publish the static frontend and provide a public URL.
+
+You can also deploy the folder as a static site on Vercel.
+
+## Important demo limitations
+- This is a frontend-only demonstration. It does not include FastAPI, PostgreSQL, authentication, real AI/ML models, SHAP calculations, RAG retrieval, persistent storage or live advisor/admin permissions.
+- The sample student details, scores, career matches, charts, tasks and alerts are illustrative.
+- The aptitude test includes five sample questions to demonstrate the UI. The FYP document describes an adaptive assessment of about 30 questions.
+- CV upload is local UI-only; the selected file is not sent to a server.
+- The chatbot gives a placeholder response and is not connected to an LLM or verified knowledge base.
+
+## Project-aligned areas
+Student profile, adaptive aptitude test, RIASEC assessment concept, Top-5 recommendations, SHAP explanation concept, skill gap analysis, adaptive roadmap, Pivot Mode, RAG counsellor interface, CV Analyzer, Study Planner, student progress, advisor early-warning dashboard, fairness audit, admin knowledge base and privacy settings.
