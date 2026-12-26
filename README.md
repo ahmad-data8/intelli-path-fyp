@@ -1,26 +1,40 @@
-# Intelli Path Frontend Demo
+# Intelli Path – Intelligent Education Planning System
 
-A responsive, single-page frontend prototype based on the uploaded Intelli Path FYP document.
+AI-powered web platform designed to guide students in selecting academic programs, courses, learning paths, and careers through explainable recommendations, skill-gap analysis, an adaptive learning roadmap, Pivot Mode, and a grounded AI Career Counsellor.
 
-## Run locally
-1. Extract the ZIP.
-2. Open `index.html` in Chrome, Edge or Firefox.
+**Department of Software Engineering, SST — University of Management and Technology (UMT), Lahore**  
+**Supervisor:** Dr Amber Sultan  
+**Session:** Fall 2023 – Spring 2027 (FYP-I Fall 2026 – Spring 2027)
 
-No build tools or installation are required. Chart.js and Google Fonts load from CDNs, so an internet connection improves the display.
+---
 
-## Deploy to Netlify
-1. Open https://app.netlify.com/drop
-2. Drag the extracted `intelli_path_frontend` folder onto the page.
-3. Netlify will publish the static frontend and provide a public URL.
+## Project Links
+- **Jira Board:** [Intelli Path Jira](https://ahmadfarhan.atlassian.net/jira/software/projects/INTELIPATH/summary)
+- **Figma UI/UX Designs:** [Intelli Path Figma](https://www.figma.com/design/oudt9DxOfjdeG4UlLjoWMP/Intelli-Path-%E2%80%93-UI-UX-Design?node-id=0-1&t=iTpwnmz0XMsRU2gm-1)
+- **Slack Workspace:** [Intelli Path Slack](https://join.slack.com/t/intelli-path-group/shared_invite/zt-4j8edib9w-C2XSWEnQIaUwOJJeJhKYOQ)
 
-You can also deploy the folder as a static site on Vercel.
+---
 
-## Important demo limitations
-- This is a frontend-only demonstration. It does not include FastAPI, PostgreSQL, authentication, real AI/ML models, SHAP calculations, RAG retrieval, persistent storage or live advisor/admin permissions.
-- The sample student details, scores, career matches, charts, tasks and alerts are illustrative.
-- The aptitude test includes five sample questions to demonstrate the UI. The FYP document describes an adaptive assessment of about 30 questions.
-- CV upload is local UI-only; the selected file is not sent to a server.
-- The chatbot gives a placeholder response and is not connected to an LLM or verified knowledge base.
+## Team Members & Module Ownership
 
-## Project-aligned areas
-Student profile, adaptive aptitude test, RIASEC assessment concept, Top-5 recommendations, SHAP explanation concept, skill gap analysis, adaptive roadmap, Pivot Mode, RAG counsellor interface, CV Analyzer, Study Planner, student progress, advisor early-warning dashboard, fairness audit, admin knowledge base and privacy settings.
+| Member | Student ID | Module | Scope (Epics) |
+|---|---|---|---|
+| **Ahmad Shehryar Feroz** | S2023065076 | M1 – Adaptive Test & Recommender | Epic 2, Epic 3 |
+| **Muhammad Ahmad Farhan** | F2023065201 | M2 – Skill-Gap, Roadmap & Pivot Mode | Epic 4, Epic 5 |
+| **Muhammad Ali** | F2021065017 | M3 – AI Counsellor (RAG) & CV Analyzer | Epic 6, Epic 7 |
+| **Muhammad Ali Asad** | F2023065141 | M4 – Platform, Dashboards & Admin | Epic 1, Epic 8 |
+
+---
+
+## Repository Structure
+
+```text
+intelli-path-fyp/
+├── frontend/      # React application (Student, Advisor, Admin portals)
+├── backend/       # FastAPI application, routers, schemas, SQLAlchemy models
+├── ai_engine/     # Recommender, SHAP, skill-gap, roadmap, RAG, CV analyzer, early warning
+├── ml_pipeline/   # Offline training, evaluation, and model publishing scripts
+├── data/          # Seed data, knowledge-base content, licence register (no personal data)
+├── tests/         # pytest test suite
+├── docker/        # Dockerfiles and deployment configuration (GCP Cloud Run)
+└── docs/          # FYP documentation, diagrams, and meeting records
